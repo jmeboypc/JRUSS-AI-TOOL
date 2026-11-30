@@ -9,7 +9,7 @@
 ## 1. Installation (Windows)
 
 1. Go to the **[Releases](../../releases)** page on GitHub (on the right-hand side of this page).
-2. Under the latest release (e.g. `v2.5.7`), download **`JRUSS_AI_TOOL_Setup_vX.Y.Z.msi`**.
+2. Under the latest release, download the **`.msi` installer file** (`JRUSS_AI_TOOL_Setup_...msi`).
 3. Double-click the downloaded `.msi` file to launch the Windows Installer.
    - *If Windows SmartScreen shows **"Windows protected your PC"**:* click **More info** → **Run anyway**. *(This appears because the app is independently published without a paid corporate certificate.)*
 4. Follow the installer wizard (**Next → Accept License → Install → Finish**).
